@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyc~
+.defaults/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Project-specific
+.hatch/
+.coverage
+.mypy_cache/
+.tox/
+.pytest_cache/
+
+# Logs and temporary media
+logs/
+*.log
+tmp/
+temp/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.srt
+
+# AI models
+*.pt
+*.onnx
+*.safetensors
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-shorts-clipper"
+version = "0.1.0"
+description = "Local AI-powered application converting YouTube live streams into edited YouTube Shorts and Instagram Reels"
+requires-python = ">=3.11"
+dependencies = [
+    # Phase 1 foundation only - minimal dependencies
+    "pydantic>=2.7",           # Data validation
+    "pydantic-settings>=2.2",  # Settings management
+]
+
+[project.optional-dependencies]
+dev = [
+    # Testing & quality (no Poetry)
+    "pytest>=7.4",               # Test framework
+    "pytest-timeout>=2.0",       # Timeout for hanging tests
+    "black>=23.0",               # Code formatter
+    "isort>=5.12",               # Import sorting
+    "ruff>=0.1.0",               # Linter & formatter
+    "mypy>=1.7",                 # Type checker
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/"]
+addopts = "-v --timeout=60"
+
+[tool.setuptools.packages.find]
+where = ["src"]
